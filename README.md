@@ -1,5 +1,6 @@
 # Accessibility Theme Mode Toggle
 
+[![Release](https://img.shields.io/github/v/release/ctaxnagomi/dark-light-colorblind-mode?sort=semver)](https://github.com/ctaxnagomi/dark-light-colorblind-mode/releases) [![Package ZIP](https://github.com/ctaxnagomi/dark-light-colorblind-mode/actions/workflows/release-package.yml/badge.svg)](https://github.com/ctaxnagomi/dark-light-colorblind-mode/actions/workflows/release-package.yml)
 Version: 0.0.0.0
 Developer: Rikayu Wilzam/ctaxnagom
 
