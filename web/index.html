@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Accessibility Theme Mode Toggle (Web Demo)</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Accessibility Theme Mode Toggle</h1>
+      <p class="subtitle">Light • Dark • Colorblind</p>
+    </header>
+
+    <main class="content">
+      <section>
+        <div class="a11y-theme-toggle" data-component="a11y-toggle">
+          <div class="toggle" role="radiogroup" aria-label="Theme mode">
+            <button class="option" data-mode="light" role="radio" aria-checked="false" aria-label="Switch to light mode">Light</button>
+            <button class="option" data-mode="dark" role="radio" aria-checked="false" aria-label="Switch to dark mode">Dark</button>
+            <button class="option" data-mode="colorblind" role="radio" aria-checked="false" aria-label="Switch to colorblind mode">Colorblind</button>
+            <span class="slider" aria-hidden="true"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="demo">
+        <h2>Demo content</h2>
+        <p>
+          This page demonstrates a responsive, accessible toggle that supports Light, Dark, and Colorblind modes. In Colorblind mode, you will be prompted for the color(s) you have difficulty seeing, and the palette will adapt accordingly.
+        </p>
+        <div class="swatches">
+          <div class="swatch" data-role="primary">Primary</div>
+          <div class="swatch" data-role="accent">Accent</div>
+          <div class="swatch" data-role="ok">OK</div>
+          <div class="swatch" data-role="warn">Warn</div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./js/toggle.js" defer></script>
+  </body>
+</html>

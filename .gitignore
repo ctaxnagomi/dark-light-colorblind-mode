@@ -1,0 +1,17 @@
+# Ignore OS/editor junk
+.DS_Store
+Thumbs.db
+*.log
+
+# Node/JS common
+node_modules/
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+
+# Misc
+.tmp/
+.cache/
